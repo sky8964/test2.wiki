@@ -39,7 +39,7 @@
 【翻墙工具】蓝灯(Lantern)最新版本地址：https://github.com/getlantern/lantern/releases/tag/latest
 
 下载视频教程
-[Linux版]() [Windows版]()
+Linux版[]() Windows版[]()
 
 
 
