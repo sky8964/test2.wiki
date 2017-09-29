@@ -24,13 +24,14 @@
 * 献言献策（出点子）
 * 提供爆料、文宣资料等等
 * 参与网站编辑
+* 加入“自由讨论，凝聚力量智慧”栏目里的小组
 
 ## <a id=4>:book:推荐文档</a> [:top:](#0)
 * [推荐网址.xlsx](https://github.com/sky8964/document/raw/master/%E6%8E%A8%E8%8D%90%E7%BD%91%E5%9D%80.xlsx)
 * [Tox点对点安全通信使用说明.docx](https://github.com/sky8964/document/raw/master/Tox%E7%82%B9%E5%AF%B9%E7%82%B9%E5%AE%89%E5%85%A8%E9%80%9A%E4%BF%A1%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.docx)
 
 ## <a id=5>:rocket:鼓励翻墙</a> [:top:](#0)
-
+【翻墙工具】蓝灯(Lantern)最新版本地址：  https://github.com/getlantern/lantern/releases/tag/latest
 
 
 
