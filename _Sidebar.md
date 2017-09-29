@@ -4,7 +4,7 @@
 [:speech_balloon:自由讨论  
 凝聚力量智慧](https://github.com/sky8964/forum/issues "讨论议题，汇集众人智慧，结果公布到主站。为删除大量不实言论，此论坛周期性重建，所有数据清空。")
 
-## **信息发布栏目**  
+## 信息发布栏目  
 [:two_men_holding_hands:推特党筹委会:new:](推特党筹委会)  
 :feelsgood:同胞受难区(筹建)  
 :bomb:爆料区(筹建)  
@@ -14,6 +14,6 @@
 
 ## 资料发布下载
 [:fist:郭文贵视频音频:pray:](https://github.com/sky8964/home/wiki/%E9%83%AD%E6%96%87%E8%B4%B5%E8%A7%86%E9%A2%91%E4%B8%8E%E9%9F%B3%E9%A2%91%E4%B8%8B%E8%BD%BD%E5%8C%BA)  
-[:books:文档区](文档区)
+[:books:文档区](文档区)  
 
 
