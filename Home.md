@@ -15,3 +15,4 @@ Welcome to the test2 wiki!
 \(完整版\)
 
 [aa](aa#1)
+[aa](aa#2)
