@@ -31,7 +31,8 @@
 * [Tox点对点安全通信使用说明.docx](https://github.com/sky8964/document/raw/master/Tox%E7%82%B9%E5%AF%B9%E7%82%B9%E5%AE%89%E5%85%A8%E9%80%9A%E4%BF%A1%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.docx)
 
 ## <a id=5>:rocket:鼓励翻墙</a> [:top:](#0)
-【翻墙工具】蓝灯(Lantern)最新版本地址：  https://github.com/getlantern/lantern/releases/tag/latest
+【翻墙工具】蓝灯(Lantern)最新版本地址：https://github.com/getlantern/lantern/releases/tag/latest
+视频教程
 
 
 
