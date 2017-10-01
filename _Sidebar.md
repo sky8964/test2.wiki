@@ -6,14 +6,17 @@
 
 ## 信息发布栏目  
 [:two_men_holding_hands:推特党筹委会:new:](推特党筹委会)  
-:feelsgood:同胞受难区(筹建)  
-:bomb:爆料区(筹建)  
-:mega:文宣区(筹建)  
-:muscle:支援区(筹建)  
-:feet:行动区(筹建)  
+[:feelsgood:同胞受难区](同胞受难区)  
+[:bomb:爆料区](爆料区)  
+[:mega:文宣区](文宣区)  
+[:muscle:支援区](支援区)  
+[:feet:行动区](行动区)  
+
+## 专栏
+郭文贵
+* [:fist:郭文贵视频与音频下载区:pray:](https://github.com/sky8964/home/wiki/%E9%83%AD%E6%96%87%E8%B4%B5%E8%A7%86%E9%A2%91%E4%B8%8E%E9%9F%B3%E9%A2%91%E4%B8%8B%E8%BD%BD%E5%8C%BA)  
 
 ## 资料发布下载
-[:fist:郭文贵视频与音频下载区:pray:](https://github.com/sky8964/home/wiki/%E9%83%AD%E6%96%87%E8%B4%B5%E8%A7%86%E9%A2%91%E4%B8%8E%E9%9F%B3%E9%A2%91%E4%B8%8B%E8%BD%BD%E5%8C%BA)  
 [:books:文档区](文档区)  
 
 
